@@ -18,13 +18,14 @@ const vazirmatn = localFont({
 });
 
 export const metadata = {
+  applicationName: "AradCode",
   title: {
     default: "آراد محمدیان | توسعه‌دهنده فرانت‌اند و React",
-    template: "%s | آراد محمدیان",
+    template: "%s | AradCode",
   },
   description:
     "سایت شخصی آراد محمدیان، توسعه‌دهنده فرانت‌اند و React؛ معرفی تخصص‌ها، پروژه‌ها و راه‌های ارتباطی.",
-  keywords: ["آراد محمدیان", "فرانت‌اند", "React", "Next.js", "Tailwind CSS", "پورتفولیو"],
+  keywords: ["AradCode", "آراد محمدیان", "فرانت‌اند", "React", "Next.js", "Tailwind CSS", "پورتفولیو"],
 };
 
 export const viewport = {
