@@ -15,7 +15,8 @@ export default function Footer() {
       />
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-4 py-8 sm:px-6 md:flex-row lg:px-8">
         <div className="text-center md:text-start">
-          <p className="text-base font-extrabold text-white">{t.common.name}</p>
+          <p className="text-base font-extrabold text-white">{t.common.brand}</p>
+          <p className="mt-1 text-sm text-slate-400">{t.common.name}</p>
           <p className="mt-1 text-sm text-slate-400">{t.footer.tagline}</p>
           <p className="mt-2 text-xs text-slate-500">
             © {year} — {t.footer.rights} · {t.footer.builtWith}
