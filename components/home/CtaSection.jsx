@@ -16,11 +16,11 @@ export default function CtaSection({ href, eyebrow, title, text, buttonLabel, va
     <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
       <Reveal className="glass-card relative overflow-hidden rounded-3xl p-6 sm:p-10">
         <div
-          className="pointer-events-none absolute -bottom-20 -start-10 h-56 w-56 rounded-full bg-accent/20 blur-3xl"
+          className="pointer-events-none absolute -bottom-20 -inset-s-10 h-56 w-56 rounded-full bg-accent/20 blur-3xl"
           aria-hidden="true"
         />
         <div
-          className="pointer-events-none absolute -top-20 -end-10 h-56 w-56 rounded-full bg-royal/70 blur-3xl"
+          className="pointer-events-none absolute -top-20 -inset-e-10 h-56 w-56 rounded-full bg-royal/70 blur-3xl"
           aria-hidden="true"
         />
         <div className="relative flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">

@@ -5,7 +5,7 @@ export default function ProjectSkeleton() {
       role="status"
       aria-live="polite"
     >
-      <div className="skeleton-shimmer aspect-[16/10] w-full" />
+      <div className="skeleton-shimmer aspect-16/10 w-full" />
       <div className="flex flex-col gap-3 p-5">
         <div className="skeleton-shimmer h-6 w-2/3 rounded-lg" />
         <div className="skeleton-shimmer h-4 w-full rounded-lg" />

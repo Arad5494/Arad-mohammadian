@@ -16,7 +16,7 @@ export default function AboutPreview() {
     >
       <Reveal className="glass-card relative overflow-hidden rounded-3xl p-6 sm:p-10">
         <div
-          className="pointer-events-none absolute -top-16 -end-16 h-48 w-48 rounded-full bg-accent/15 blur-3xl"
+          className="pointer-events-none absolute -top-16 -inset-e-16 h-48 w-48 rounded-full bg-accent/15 blur-3xl"
           aria-hidden="true"
         />
         <div className="relative grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:gap-10">

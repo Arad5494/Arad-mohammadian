@@ -28,7 +28,7 @@ export default function AboutPage() {
 
             <Reveal delay={280}>
               <blockquote className="relative mt-2 rounded-2xl border-s-4 border-accent bg-accent/10 px-5 py-5 text-base font-bold leading-8 text-white sm:text-lg">
-                <span className="absolute -top-3 start-3 text-4xl text-accent-light" aria-hidden="true">
+                <span className="absolute -top-3 inset-s-3 text-4xl text-accent-light" aria-hidden="true">
                   ”
                 </span>
                 {about.quote}
@@ -80,7 +80,7 @@ export default function AboutPage() {
           </aside>
         </div>
 
-        <Reveal className="mt-12 overflow-hidden rounded-3xl bg-gradient-to-br from-royal via-navy to-violet-deep p-6 text-center sm:p-10">
+        <Reveal className="mt-12 overflow-hidden rounded-3xl bg-linear-to-br from-royal via-navy to-violet-deep p-6 text-center sm:p-10">
           <h2 className="text-xl font-extrabold text-white sm:text-2xl">{about.ctaTitle}</h2>
           <p className="mx-auto mt-2 max-w-xl text-sm leading-7 text-slate-300 sm:text-base">
             {about.ctaText}

@@ -25,7 +25,7 @@ export default function SkillsPreview() {
           <Reveal as="li" key={skill.id} delay={index * 70} className="h-full">
             <article className="group glass-card relative h-full overflow-hidden rounded-2xl p-5 transition duration-300 hover:-translate-y-1.5 hover:border-accent/40 hover:shadow-xl hover:shadow-accent/10">
               <div
-                className="pointer-events-none absolute -top-10 -end-10 h-28 w-28 rounded-full opacity-0 blur-2xl transition duration-500 group-hover:opacity-30"
+                className="pointer-events-none absolute -top-10 -inset-e-10 h-28 w-28 rounded-full opacity-0 blur-2xl transition duration-500 group-hover:opacity-30"
                 style={{ backgroundColor: skill.accent }}
                 aria-hidden="true"
               />
@@ -53,7 +53,7 @@ export default function SkillsPreview() {
                 </div>
                 <div className="h-2 overflow-hidden rounded-full bg-white/10" role="presentation">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-accent to-accent-light transition-[width] duration-700"
+                    className="h-full rounded-full bg-linear-to-r from-accent to-accent-light transition-[width] duration-700"
                     style={{ width: `${skill.level}%` }}
                   />
                 </div>
@@ -70,9 +70,8 @@ export default function SkillsPreview() {
         >
           {t.common.viewAllSkills}
           <span
-            className={`inline-block transition-transform duration-300 ${
-              isRtl ? "rotate-180 group-hover:-translate-x-1" : "group-hover:translate-x-1"
-            }`}
+            className={`inline-block transition-transform duration-300 ${isRtl ? "rotate-180 group-hover:-translate-x-1" : "group-hover:translate-x-1"
+              }`}
             aria-hidden="true"
           >
             →

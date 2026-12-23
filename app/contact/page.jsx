@@ -9,7 +9,7 @@ function ContactMethod({ icon, label, children }) {
   return (
     <article className="group glass-card relative overflow-hidden rounded-3xl p-5 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl hover:shadow-accent/10 sm:p-6">
       <div
-        className="pointer-events-none absolute -top-12 -end-12 h-32 w-32 rounded-full bg-accent/20 opacity-0 blur-3xl transition duration-500 group-hover:opacity-100"
+        className="pointer-events-none absolute -top-12 -inset-e-12 h-32 w-32 rounded-full bg-accent/20 opacity-0 blur-3xl transition duration-500 group-hover:opacity-100"
         aria-hidden="true"
       />
       <div className="relative flex items-start gap-4">
@@ -97,7 +97,6 @@ export default function ContactPage() {
             <ul className="mt-5 grid gap-4 sm:grid-cols-2">
               {socials.map((social) => (
                 <li key={social.name}>
-                  {/* Conditional: show a real link when the profile URL is set. */}
                   {social.href ? (
                     <a
                       href={social.href}
@@ -125,7 +124,7 @@ export default function ContactPage() {
                   ) : (
                     <div
                       aria-disabled="true"
-                      className="flex items-center justify-between gap-3 rounded-2xl border border-dashed border-white/15 bg-white/[0.03] px-4 py-4"
+                      className="flex items-center justify-between gap-3 rounded-2xl border border-dashed border-white/15 bg-white/3 px-4 py-4"
                     >
                       <span className="flex items-center gap-3">
                         <span
@@ -148,9 +147,9 @@ export default function ContactPage() {
         </Reveal>
 
         <Reveal delay={160} className="mt-10">
-          <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-violet-deep via-navy to-royal p-6 text-center sm:p-10">
+          <section className="relative overflow-hidden rounded-3xl bg-linear-to-br from-violet-deep via-navy to-royal p-6 text-center sm:p-10">
             <div
-              className="pointer-events-none absolute -top-20 start-1/2 h-48 w-48 -translate-x-1/2 rounded-full bg-accent/25 blur-3xl"
+              className="pointer-events-none absolute -top-20 inset-s-1/2 h-48 w-48 -translate-x-1/2 rounded-full bg-accent/25 blur-3xl"
               aria-hidden="true"
             />
             <h2 className="relative text-xl font-extrabold text-white sm:text-2xl">
