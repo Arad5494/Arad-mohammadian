@@ -99,8 +99,7 @@ export default function Hero() {
                     alt={t.home.photoAlt}
                     fill
                     sizes="(max-width: 1024px) 90vw, 420px"
-                    className="object-cover"
-                    
+                    className="object-cover object-top"
                   />
                 ) : (
                   <div className="flex h-full flex-col items-center justify-center gap-4 p-6 text-center">
