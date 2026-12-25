@@ -17,15 +17,35 @@ const vazirmatn = localFont({
   display: "swap",
 });
 
+const siteUrl = "https://arad5494.github.io/Arad-mohammadian";
+const siteTitle = "آراد محمدیان | توسعه‌دهنده فرانت‌اند و React";
+const siteDescription = "آراد محمدیان، توسعه‌دهنده فرانت‌اند و React";
+const shareImage = `${siteUrl}/images/arad-image/arad-image3.png`;
+
 export const metadata = {
+  metadataBase: new URL(siteUrl),
   applicationName: "AradCode",
   title: {
-    default: "آراد محمدیان | توسعه‌دهنده فرانت‌اند و React",
+    default: siteTitle,
     template: "%s | AradCode",
   },
-  description:
-    " آراد محمدیان، توسعه‌دهنده فرانت‌اند و React",
+  description: siteDescription,
   keywords: ["AradCode", "آراد محمدیان", "فرانت‌اند", "React", "Next.js", "Tailwind CSS", "پورتفولیو"],
+  openGraph: {
+    type: "website",
+    locale: "fa_IR",
+    siteName: "AradCode",
+    url: siteUrl,
+    title: siteTitle,
+    description: siteDescription,
+    images: [{ url: shareImage, alt: "آراد محمدیان" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: [shareImage],
+  },
 };
 
 export const viewport = {
