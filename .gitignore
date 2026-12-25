@@ -21,11 +21,4 @@ npm-debug.log*
 
 # next.js generated
 next-env.d.ts
-public/images/projects/project-default.svg
-public/images/tech/css.svg
-public/images/tech/html.svg
-public/images/tech/javascript.svg
-public/images/tech/nextjs.svg
-public/images/tech/react.svg
-public/images/tech/tailwind.svg
 docs/arad-site-code-guide.pdf

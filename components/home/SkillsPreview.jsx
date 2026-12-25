@@ -6,6 +6,7 @@ import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { skills } from "@/lib/data/skills";
+import { assetPath } from "@/lib/utils/assetPath";
 
 export default function SkillsPreview() {
   const { t, locale, isRtl } = useLanguage();
@@ -32,7 +33,7 @@ export default function SkillsPreview() {
               <div className="relative flex items-start gap-4">
                 <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-white/10 bg-ink/70 p-3 transition duration-300 group-hover:scale-110 group-hover:border-accent/40">
                   <Image
-                    src={skill.icon}
+                    src={assetPath(skill.icon)}
                     alt={`${skill.name[locale]} logo`}
                     width={40}
                     height={40}

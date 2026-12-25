@@ -5,10 +5,11 @@ import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { DEFAULT_PROJECT_IMAGE } from "@/lib/data/projects";
+import { assetPath } from "@/lib/utils/assetPath";
 
 export default function ProjectDetail({ project }) {
   const { t, locale, isRtl } = useLanguage();
-  const imageSrc = project.image || DEFAULT_PROJECT_IMAGE;
+  const imageSrc = assetPath(project.image || DEFAULT_PROJECT_IMAGE);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">

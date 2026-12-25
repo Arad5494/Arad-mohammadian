@@ -4,10 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { DEFAULT_PROJECT_IMAGE } from "@/lib/data/projects";
+import { assetPath } from "@/lib/utils/assetPath";
 
 export default function ProjectCard({ project }) {
   const { t, locale, isRtl } = useLanguage();
-  const imageSrc = project.image || DEFAULT_PROJECT_IMAGE;
+  const imageSrc = assetPath(project.image || DEFAULT_PROJECT_IMAGE);
 
   return (
     <article className="group glass-card relative flex h-full flex-col overflow-hidden rounded-3xl transition duration-300 hover:-translate-y-1.5 hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/10">

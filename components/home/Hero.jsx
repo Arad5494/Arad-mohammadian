@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { profile } from "@/lib/data/profile";
+import { assetPath } from "@/lib/utils/assetPath";
 
 export default function Hero() {
   const { t, isRtl } = useLanguage();
@@ -95,7 +96,7 @@ export default function Hero() {
               <div className="relative aspect-4/5 overflow-hidden rounded-3xl border border-dashed border-white/20 bg-linear-to-br from-navy via-royal/80 to-violet-deep">
                 {profile.photo ? (
                   <Image
-                    src={profile.photo}
+                    src={assetPath(profile.photo)}
                     alt={t.home.photoAlt}
                     fill
                     sizes="(max-width: 1024px) 90vw, 420px"

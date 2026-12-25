@@ -5,6 +5,7 @@ import Reveal from "@/components/ui/Reveal";
 import PageHeader from "@/components/ui/PageHeader";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { skills } from "@/lib/data/skills";
+import { assetPath } from "@/lib/utils/assetPath";
 
 export default function SkillsPage() {
   const { t, locale } = useLanguage();
@@ -28,7 +29,7 @@ export default function SkillsPage() {
                   <div className="flex items-center gap-4">
                     <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl border border-white/10 bg-ink/70 p-3.5 transition duration-300 group-hover:scale-110 group-hover:border-accent/40">
                       <Image
-                        src={skill.icon}
+                        src={assetPath(skill.icon)}
                         alt={`${skill.name[locale]} logo`}
                         width={44}
                         height={44}
