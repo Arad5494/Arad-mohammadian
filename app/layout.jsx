@@ -24,7 +24,7 @@ export const metadata = {
     template: "%s | AradCode",
   },
   description:
-    "سایت شخصی آراد محمدیان، توسعه‌دهنده فرانت‌اند و React؛ معرفی تخصص‌ها، پروژه‌ها و راه‌های ارتباطی.",
+    " آراد محمدیان، توسعه‌دهنده فرانت‌اند و React",
   keywords: ["AradCode", "آراد محمدیان", "فرانت‌اند", "React", "Next.js", "Tailwind CSS", "پورتفولیو"],
 };
 
