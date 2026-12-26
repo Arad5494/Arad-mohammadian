@@ -17,7 +17,7 @@ const vazirmatn = localFont({
   display: "swap",
 });
 
-const siteUrl = "https://arad5494.github.io/Arad-mohammadian";
+const siteUrl = "https://arad-dev.ir";
 const siteTitle = "آراد محمدیان | توسعه‌دهنده فرانت‌اند و React";
 const siteDescription = "آراد محمدیان، توسعه‌دهنده فرانت‌اند و React";
 const shareImage = `${siteUrl}/images/arad-image/arad-image3.png`;
